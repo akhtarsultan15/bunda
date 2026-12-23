@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Selamat Hari Ibu, Sayang</title>
+<meta name="claude:search" content="Halaman ucapan Hari Ibu dari suami untuk istri. Ada bunga yang mekar dan berputar saat digulir, teks yang menyala kata demi kata, surat lipat yang terbuka, dan tombol hujan hati.">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--malam:#2b0f33;--pink:#ff7a9c;--kuning:#ffc247;--kertas:#fff5ec;--tinta:#3a1c3f;--halus:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden}
+body{background:#17081c;color:var(--kertas);font:1rem/1.65 Figtree,sans-serif;display:flex;justify-content:center}
+#app{width:100%;max-width:430px;height:100%;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 0,#63235f,var(--malam) 65%)}
+h1,h2{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.1}
+h1{font-size:2.8rem}h2{font-size:1.9rem}
+#layar{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#layar::-webkit-scrollbar{display:none}
+.hal{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;text-align:center;padding:calc(28px + env(safe-area-inset-top,0px)) 24px calc(110px + env(safe-area-inset-bottom,0px))}
+.hal::before,.hal::after{content:"";margin:auto}
+.hal>*{flex-shrink:0;margin-bottom:18px;opacity:0;transform:translateY(24px) scale(.97);transition:opacity .7s var(--halus),transform .9s var(--halus)}
+.hal.aktif>*{opacity:1;transform:none}
+.hal.aktif>:nth-child(2){transition-delay:.1s}.hal.aktif>:nth-child(3){transition-delay:.2s}.hal.aktif>:nth-child(4){transition-delay:.3s}
+#bunga{width:220px;height:220px;position:relative}
+#putar{position:absolute;inset:0;animation:putar 40s linear infinite}
+#putar i{position:absolute;left:39%;top:2%;width:22%;height:48%;border-radius:50%;background:var(--pink);opacity:.8;mix-blend-mode:screen;transform-origin:50% 100%;transform:rotate(var(--r)) scaleY(0);transition:transform 1.4s var(--halus)}
+.aktif #putar i{transform:rotate(var(--r))}
+#putar b{position:absolute;inset:38%;border-radius:50%;background:var(--kuning)}
+@keyframes putar{to{transform:rotate(360deg)}}
+#foto{width:240px;height:320px;border-radius:999px 999px 24px 24px;border:7px solid var(--kertas);background:linear-gradient(160deg,var(--pink),var(--kuning));display:flex;align-items:center;justify-content:center;font:4.5rem Gloock,serif;color:var(--tinta);overflow:hidden}
+#foto img{width:100%;height:100%;object-fit:cover}
+#kata{font:1.6rem/1.5 Gloock,Georgia,serif}
+#kata span{opacity:0;transition:opacity .6s}
+.aktif #kata span{opacity:1}
+#amplop{width:100%;background:var(--kertas);color:var(--tinta);border-radius:24px;padding:20px 24px;text-align:left}
+#isi{display:grid;grid-template-rows:0fr;transition:grid-template-rows .9s var(--halus)}
+#isi>div{overflow:hidden}#isi p{margin-top:12px}
+#amplop.buka #isi{grid-template-rows:1fr}
+button{font:600 1rem Figtree,sans-serif;border:0;border-radius:99px;padding:14px 26px;background:var(--kuning);color:var(--tinta);cursor:pointer;transition:transform .2s var(--halus)}
+button:active{transform:scale(.94)}
+button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+nav{position:absolute;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:repeat(5,1fr);padding:6px;border-radius:28px;background:rgba(255,245,236,.14);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+nav button{background:none;color:var(--kertas);padding:6px 0;font-size:.72rem;position:relative}
+nav button span{display:block;font-size:1.25rem}
+nav button[aria-current=true]{color:var(--tinta)}
+#pil{position:absolute;top:6px;bottom:6px;left:6px;width:calc((100% - 12px)/5);border-radius:22px;background:var(--kertas);transition:transform .5s var(--halus)}
+#musik{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:12px;width:42px;height:42px;padding:0;background:var(--kertas)}
+#tirai{position:absolute;inset:0;z-index:9;background:var(--malam);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;padding:24px;transition:transform .9s var(--halus),visibility .9s}
+#tirai.hilang{transform:translateY(-100%);visibility:hidden}
+.terbang{position:absolute;bottom:-50px;z-index:8;pointer-events:none;animation:naik 3.2s ease-in forwards}
+@keyframes naik{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.terbang{display:none}}
+</style>
+</head>
+<body>
+<div id="app">
+<main id="layar">
+<section class="hal"><div id="bunga" aria-hidden="true"><div id="putar"></div></div><h1>Selamat Hari Ibu</h1><h2 style="color:var(--pink)">Eki Nurwahyu</h2><p>Geser ke samping ya, Sayang.</p></section>
+<section class="hal"><h2>Perempuan tercantik di rumah kita</h2><div id="foto">EN</div><p>Senyummu bikin rumah terasa pulang.</p></section>
+<section class="hal"><p id="kata">Kamu bangun paling pagi dan tidur paling akhir. Di tengah semua lelah itu, rumah kita tetap hangat, karena ada kamu.</p></section>
+<section class="hal"><h2>Surat untukmu</h2><div id="amplop"><strong>Eki sayangku,</strong><div id="isi"><div><p>Terima kasih sudah mengandung, melahirkan, dan membesarkan dua anak kita dengan sepenuh hati.</p><p>Maaf kalau aku sering lupa bilang betapa berartinya semua yang kamu lakukan. Aku melihatnya, dan aku bersyukur setiap hari.</p><p>Kamu ibu yang luar biasa, dan tetap perempuan yang membuatku jatuh cinta.</p><p>Peluk sayang,<br>Suamimu dan dua anak kita</p></div></div></div><button id="buka" aria-expanded="false">Buka suratnya</button></section>
+<section class="hal"><h2>Kami sayang Ibu</h2><p>Hari ini dan seterusnya. Tekan tombolnya untuk menerima peluk dari kami bertiga.</p><button id="peluk">Kirim peluk</button></section>
+</main>
+<nav><i id="pil"></i></nav>
+<button id="musik" aria-label="Matikan musik" hidden>🔊</button>
+<div id="tirai"><h2>Ada hadiah kecil<br>untuk Eki Nurwahyu</h2><p>Nyalakan suaramu, ya.</p><button id="mulai">Buka hadiahnya</button></div>
+</div>
+<script>
+const $=id=>document.getElementById(id),layar=$('layar'),hal=[...document.querySelectorAll('.hal')],nav=document.querySelector('nav'),pil=$('pil');
+for(let n=0;n<12;n++){const i=document.createElement('i');i.style.setProperty('--r',n*30+'deg');i.style.transitionDelay=n*.07+'s';$('putar').appendChild(i)}
+$('putar').appendChild(document.createElement('b'));
+$('kata').innerHTML=$('kata').textContent.split(' ').map((w,i)=>'<span style="transition-delay:'+i*.12+'s">'+w+'</span>').join(' ');
+const tab=[['🌸','Beranda'],['📷','Foto'],['💬','Cerita'],['💌','Surat'],['🤗','Peluk']].map(([ikon,nama],i)=>{const b=document.createElement('button');b.innerHTML='<span>'+ikon+'</span>'+nama;b.onclick=()=>layar.scrollTo({left:i*layar.clientWidth,behavior:'smooth'});nav.appendChild(b);return b});
+let kini=-1;
+function pindah(){const i=Math.round(layar.scrollLeft/layar.clientWidth);if(i===kini)return;kini=i;hal.forEach((h,n)=>{h.classList.toggle('aktif',n===i);h.inert=n!==i});tab.forEach((b,n)=>b.setAttribute('aria-current',n===i));pil.style.transform='translateX('+i*100+'%)'}
+layar.addEventListener('scroll',pindah,{passive:true});
+$('buka').onclick=()=>{const o=$('amplop').classList.toggle('buka');$('buka').textContent=o?'Tutup suratnya':'Buka suratnya';$('buka').setAttribute('aria-expanded',o)};
+$('peluk').onclick=()=>{for(let n=0;n<28;n++){const h=document.createElement('span');h.className='terbang';h.textContent=['❤️','💗','🌸','💛'][n%4];h.style.left=Math.random()*90+'%';h.style.fontSize=18+Math.random()*24+'px';h.style.animationDelay=Math.random()+'s';h.onanimationend=()=>h.remove();$('app').appendChild(h)}};
+// Melodi asli, dibuat langsung di browser
+const akor=[[261.6,329.6,392,523.3],[196,246.9,293.7,392],[220,261.6,329.6,440],[174.6,220,261.6,349.2]];
+let ac,langkah=0,nyala=false,timer;
+function nada(f,t,d,v){const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)}
+function main(){const c=akor[(langkah>>3)%4],i=langkah%8,t=ac.currentTime;nada(c[[0,1,2,3,2,1,2,1][i]]*2,t,1.4,.09);if(!i){nada(c[0]/2,t,3,.12);nada(c[2],t,3,.04)}langkah++}
+const musik=$('musik');
+function putar(on){nyala=on;clearInterval(timer);if(on){ac.resume();timer=setInterval(main,375)}musik.textContent=on?'🔊':'🔇';musik.setAttribute('aria-label',on?'Matikan musik':'Nyalakan musik')}
+musik.onclick=()=>putar(!nyala);
+$('mulai').onclick=()=>{$('tirai').classList.add('hilang');pindah();try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();musik.hidden=false;putar(true)}catch(e){}};
+</script>
+</body>
+</html>
